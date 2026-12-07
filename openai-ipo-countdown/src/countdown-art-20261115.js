@@ -29,7 +29,7 @@ export function countLabel(secondsLeft) {
 
 // The picture for that count, on GitHub. More than MAX_DAYS days away there is no picture: the plain galaxy shows.
 // Bump ?v= whenever the pictures change, so Discord fetches the new ones.
-export const ART_BASE = `https://raw.githubusercontent.com/findastra/ai-ipo-countdown/main/${EDITION.app}/public/countdown-20261115/`;
+export const ART_BASE = `https://raw.githubusercontent.com/findastra/ipo-countdown/main/${EDITION.app}/public/countdown-20261115/`;
 export const ART_VERSION = 1;
 export function countArtUrl(label) {
   if (!label || (label.unit === 'days' && label.value > MAX_DAYS)) return null;

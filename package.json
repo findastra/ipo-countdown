@@ -1,5 +1,5 @@
 {
-  "name": "ai-ipo-countdown",
+  "name": "ipo-countdown",
   "version": "0.1.0",
   "private": true,
   "description": "Count down to an AI company's IPO on your Discord profile: Anthropic IPO Countdown and OpenAI IPO Countdown.",

@@ -13,7 +13,7 @@ const files = ['README.md', 'CLAUDE.md', 'AGENTS.md', 'ADDING-A-COMPANY.md', ...
     'scripts/startup-20261115.js', 'src/windows-startup-20261115.js', 'package.json'].map(f => `${app}/${f}`))];
 const forbidden = [
   [/\b(Anthropic|OpenAI) (IPO )?Presence\b/, 'app titles are "<Company> IPO Countdown"'],
-  [/Countdown Discord Presence/, 'the repo is AI IPO Countdown; the apps are "<Company> IPO Countdown"'],
+  [/Countdown Discord Presence/, 'the repo is IPO Countdown; the apps are "<Company> IPO Countdown"'],
   [/\bconfirmed\b/i, 'the dates are reported, never "confirmed"'],
   [/\b(buy|sell) (now|shares|the stock)\b/i, 'not financial advice: never tell anyone to buy or sell'],
 ];

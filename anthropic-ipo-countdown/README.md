@@ -5,7 +5,7 @@
 A free Windows companion that counts down to Anthropic's IPO on Discord, with the gold galaxy, the ticker and date,
 pricing day, a live timer on the last day and the time since the opening bell.
 
-**[Download for Windows](https://github.com/findastra/ai-ipo-countdown/raw/main/downloads/anthropic-ipo-countdown.zip)**
+**[Download for Windows](https://github.com/findastra/ipo-countdown/raw/main/downloads/anthropic-ipo-countdown.zip)**
 
 ## Start it
 
@@ -19,7 +19,7 @@ device's reduced-motion preference is respected.
 4. Optional: double-click **Enable Automatic Startup.cmd** to start it with Windows. Keep the extracted folder in place.
 
 The page's buttons: **Start**, **Stop**, **Hide Date** and **Quit** (click twice). See
-[the main README](https://github.com/findastra/ai-ipo-countdown#buttons--instructions).
+[the main README](https://github.com/findastra/ipo-countdown#buttons--instructions).
 
 **Until the built-in Discord application is registered**, add an Application ID once: create an application in the
 [Discord Developer Portal](https://discord.com/developers/applications), click **Quit**, put its Application ID in

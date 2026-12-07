@@ -22,7 +22,7 @@ for (const app of ['anthropic-ipo-countdown', 'openai-ipo-countdown']) {
     assert.deepEqual([...buttons.matchAll(/>([^<]+)<\/button>/g)].map((m) => m[1]), ['Start', 'Stop', 'Hide Date', 'Quit']);
     assert.doesNotMatch(buttons, /class="primary"/);
     // One link, to the instructions on GitHub.
-    assert.match(html, /See <a href="https:\/\/github\.com\/findastra\/ai-ipo-countdown\/blob\/main\/ADDING-A-COMPANY\.md"[^>]*>AI IPO Countdown on GitHub ↗<\/a>\./);
+    assert.match(html, /See <a href="https:\/\/github\.com\/findastra\/ipo-countdown\/blob\/main\/ADDING-A-COMPANY\.md"[^>]*>IPO Countdown on GitHub ↗<\/a>\./);
     assert.match(html, /<div class="bell" role="timer"[^>]*><span id="big-count">/);
     assert.match(html, /<canvas data-official-galaxy="(anthropic|openai)"/);
     const js = read(app, 'public/app-20261115.js');
