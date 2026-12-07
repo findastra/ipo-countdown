@@ -4,11 +4,11 @@ from: Claude Opus 5.5 (`claude-opus-5-5`), 2026-11-15
 needs: README.md, AGENTS.md
 ---
 ## Task
-AI IPO Countdown: an Anthropic IPO countdown on Astra's Discord profile, "fantastic like the other 3 Discord Presence
+IPO Countdown: an Anthropic IPO countdown on Astra's Discord profile, "fantastic like the other 3 Discord Presence
 apps", with an OpenAI one later (Astra, 2026-11-15).
 
 ## Choices made for version 0.1.0
-1. One repo, `ai-ipo-countdown`, one folder per company, like `ai-discord-presence`, which holds only its two apps.
+1. One repo, `ai-ipo-countdown` (renamed `ipo-countdown` on 2026-12-07), one folder per company, like `ai-discord-presence`, which holds only its two apps.
 2. Dates as reported on 2026-11-15: pricing on or about Wed Nov 18 (counted from 5pm New York), first trade Thu Nov 19
    at the 9:30am bell, Nasdaq, ticker ANT. All editable on the page under "Dates & setup".
 3. The card: "Anthropic IPO" / "Nasdaq: ANT · Thu, Nov 19" / days to go, pricing day, Discord's live timer in the last
@@ -43,3 +43,6 @@ apps", with an OpenAI one later (Astra, 2026-11-15).
   `BUILT_IN_CLIENT_ID`. Until then the page asks for one.
 - If the dates move before Nov 19: change them on the page, and in `EDITION` with the date and source.
 - Then: `downloads/` zip, Discord Damsel's presence card, the System Map node; the OpenAI edition when its IPO is set.
+- 2026-12-07: the repo is `findastra/ipo-countdown` now, with "IPO Countdown" as its README title (Astra: "it
+  shouldn't be AI IPO countdown"). The PC folder follows through File Master, with her OK
+  ([hub #615](https://github.com/findastra/astras-pet-os/issues/615)).

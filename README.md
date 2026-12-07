@@ -1,4 +1,4 @@
-# AI IPO Countdown
+# IPO Countdown
 
 *By Astra.*
 
@@ -46,8 +46,8 @@ A small program on your PC. Its page opens in your browser and shows a live prev
 <td width="50%"><a href="openai-ipo-countdown/README.md"><img src="docs/images/openai-ipo-app-20261115.png" alt="OpenAI IPO Countdown's page: the blue galaxy with the count until OpenAI's 2027 target, the Start, Stop, Hide Date and Quit buttons, and the card" width="100%"></a></td>
 </tr>
 <tr>
-<td align="center"><b><a href="https://github.com/findastra/ai-ipo-countdown/raw/main/downloads/anthropic-ipo-countdown.zip">⬇ Download for Windows</a></b></td>
-<td align="center"><b><a href="https://github.com/findastra/ai-ipo-countdown/raw/main/downloads/openai-ipo-countdown.zip">⬇ Download for Windows</a></b></td>
+<td align="center"><b><a href="https://github.com/findastra/ipo-countdown/raw/main/downloads/anthropic-ipo-countdown.zip">⬇ Download for Windows</a></b></td>
+<td align="center"><b><a href="https://github.com/findastra/ipo-countdown/raw/main/downloads/openai-ipo-countdown.zip">⬇ Download for Windows</a></b></td>
 </tr>
 <tr>
 <td align="center"><a href="anthropic-ipo-countdown/README.md">Everything about the Anthropic app</a></td>

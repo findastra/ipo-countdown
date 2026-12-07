@@ -41,7 +41,7 @@ test('the card says the ticker is not announced, the 2027 target, the time left 
 test('the blue galaxy in the middle of the card shows one kind of time, days drawn up to 60', () => {
   const art = s => activity(config, BELL - s, NY).assets.large_image;
   assert.equal(art(49 * 86400 + 5), `${ART_BASE}days-49.gif?v=${ART_VERSION}`);
-  assert.equal(ART_BASE, 'https://raw.githubusercontent.com/findastra/ai-ipo-countdown/main/openai-ipo-countdown/public/countdown-20261115/');
+  assert.equal(ART_BASE, 'https://raw.githubusercontent.com/findastra/ipo-countdown/main/openai-ipo-countdown/public/countdown-20261115/');
   assert.equal(art(61 * 86400), GALAXY_URL);
   assert.equal(art(3599), `${ART_BASE}minutes-59.gif?v=${ART_VERSION}`);
   assert.match(GALAXY_URL, /openai-discord-presence\/public\/galaxy-card\.gif/);

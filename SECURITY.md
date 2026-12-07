@@ -1,6 +1,6 @@
 # Security Policy
 
-`ai-ipo-countdown` is one of Astra's projects and follows the
+`ipo-countdown` is one of Astra's projects and follows the
 [Astra's PetOS security policy](https://github.com/findastra/astras-pet-os/blob/main/SECURITY.md).
 
 **Never report a vulnerability in a public issue.** Report it privately:
