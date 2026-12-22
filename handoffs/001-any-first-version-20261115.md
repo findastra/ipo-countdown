@@ -16,7 +16,7 @@ apps", with an OpenAI one later (Astra, 2026-11-15).
 4. The picture: the approved gold galaxy, the same GIF Anthropic Discord Presence shows, from its fixed address. The
    page draws the galaxy live with a gold countdown under its core.
 6. The dates and the Application ID are settings in `.local/config.json`, not on the page (Astra's layout).
-5. Port 38767 (OpenAI: 38768). Discord Damsel manages it.
+5. Its own local port, set in `src/edition-20261115.js` (the OpenAI app has another). Discord Damsel manages it.
 
 ## What I did
 - Built the app in the hub at `drafts/ai-ipo-countdown/` (hub pull request #365), from the Ableton app's Discord pipe,

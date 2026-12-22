@@ -56,7 +56,7 @@ moved, enable startup from the new copy again. To disable startup, run `node scr
 
 ## Privacy
 
-The app reads nothing on your PC. The control server binds only to `127.0.0.1`, checks Host and Origin for changes,
+The app reads nothing on your PC. The control server listens on this PC only (loopback), checks Host and Origin for changes,
 and sends no telemetry. Discord receives the card's text, a timestamp and the galaxy's image address. Settings remain
 in the Git-ignored `.local/config.json`.
 

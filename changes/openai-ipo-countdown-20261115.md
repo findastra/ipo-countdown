@@ -4,7 +4,7 @@ Astra, 2026-11-15: "make an OpenAI one, separate repo too... I think they maybe 
 but it's not for sure... just use... whatever they're saying, even though it's not official." And: "push this to GitHub
 and make a README that looks just like the Anthropic ones."
 
-- `openai-ipo-countdown/`: the same app with OpenAI's blue six-arm galaxy, blue lettering, port 38768 and 143 count
+- `openai-ipo-countdown/`: the same app with OpenAI's blue six-arm galaxy, blue lettering, its own local port and 143 count
   pictures (days up to 60). OpenAI has set no date, exchange or ticker; it is targeting 2027 (its finance chief, to staff
   on 2026-08-19 and to CNBC on 2026-11-06), so the count runs to the first trading day of 2027, Monday 4 January, and
   the card says "Ticker TBA · 2027 target".
