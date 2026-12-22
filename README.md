@@ -110,7 +110,7 @@ sharing on.
    `downloads/` holds the built ZIPs; `docs/images/` has the README pictures; `test/` checks names and the controls page
    across every app.
 2. **Run from source:** `node src/server-20261115.js` in an app folder. The page uses the local port set in the app's
-   `src/edition-20261115.js` (each app has its own); `ANTHROPIC_IPO_PORT` or `OPENAI_IPO_PORT` changes it. The server listens on 127.0.0.1 only and checks Host and Origin on
+   `src/edition-20261115.js` (each app has its own); `ANTHROPIC_IPO_PORT` or `OPENAI_IPO_PORT` changes it. The server listens on this PC only and checks Host and Origin on
    every change.
 3. **Settings** live in each app's git-ignored `.local/config.json`. Never commit it, or any log or cache.
 4. **Tests** (every app plus the naming rules): `node --test`. Add tests with every behavior change. **Rebuild the
